@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Product Modal</title>
+  </head>
+  <body>
+    <!-- Body -->
+    <div class="flex justify-center items-center min-h-screen bg-slate-200">
+      <!-- Card Container -->
+      <div
+        class="p-6 bg-white shadow-2xl rounded-xl space-y-6 md:space-y-0 md:space-x-6 flex flex-col md:flex-row"
+      >
+        <!-- image -->
+        <div>
+          <img
+            src="images/headphone.png"
+            alt="headphone"
+            class="mx-auto w-60 hover:scale-105 duration-200"
+          />
+        </div>
+        <!-- label & title -->
+        <div class="flex flex-col space-y-4 md:text-left text-center mb-4">
+          <!-- label -->
+          <div>
+            <div
+              class="inline-block rounded-full py-1 px-3 text-sm text-white bg-black"
+            >
+              Free Shipping
+            </div>
+          </div>
+          <!-- title -->
+          <div class="max-w-sm text-2xl font-medium">
+            Razer Karen Kitty Edt Gaming Headset Quartez
+          </div>
+          <!-- Price Container -->
+          <div class="flex flex-col space-y-2 text-center md:text-left">
+            <p class="line-through">$799</p>
+            <p class="font-bold text-5xl">$599</p>
+            <p class="font-light text-sm text-gray-400">
+              this offer valid until April 3rd or as long as the stcok lasts
+            </p>
+          </div>
+          <!-- Button Group -->
+          <div class="group">
+            <button
+              class="w-full duration-150 bg-blue-700 rounded-lg border border-b-8 border-b-blue-800 group-hover:border-b-0 group-hover:border-t-8 group-hover:border-t-blue-800"
+            >
+              <div
+                class="py-4 px-3 duration-150 text-white text-xl font-medium rounded-t-lg bg-blue-600 group-hover:bg-blue-800 group-hover:rounded-b-lg group-hover:rounded-t-none"
+              >
+                purchase
+              </div>
+            </button>
+          </div>
+          <!-- stock availability -->
+          <div
+            class="group flex flex-row items-center space-x-3 cursor-default"
+          >
+            <div
+              class="rounded-full bg-green-400 h-3 w-3 group-hover:animate-ping tranform-all duration-150"
+            ></div>
+            <p class="text-xs text-gray-600">50+ pcs. in stock</p>
+          </div>
+          <!-- bottom buttons container -->
+          <div
+            class="flex flex-col space-y-2 md:space-y-0 md:space-x-4 md:flex-row"
+          >
+            <button
+              class="flex space-x-2 items-center justify-center rounded-lg py-2 px-4 border-2 border-gray-300 hover:-translate-y-0.5 duration-150 hover:shadow-xl"
+            >
+              <img src="images/weight.png" alt="cart" class="w-8" />
+              <span class="text-sm font-light text-black">add to cart</span>
+            </button>
+            <button
+              class="flex space-x-2 items-center justify-center rounded-lg py-2 px-4 border-2 border-gray-300 hover:-translate-y-0.5 duration-150 hover:shadow-xl"
+            >
+              <img src="images/heart.png" alt="cart" class="w-8" />
+              <span class="text-sm font-light text-black">add to wishlist</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

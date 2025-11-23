@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+h3 {
+  font-size: 2.25rem; /* text-4xl */
+  color: var(--color-darkGrayishBlue);
+  font-weight: 700; /* bold */
+  margin-bottom: 1.5rem; /* mb-6 */
+  text-align: center;
+  /* responsive */
+}
+
+body {
+  background-image: url("../images/bg-header-desktop.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  @apply min-h-screen flex flex-col;
+}
+
+.ficon:hover {
+  filter: invert(53%) sepia(68%) saturate(434%) hue-rotate(121deg)
+    brightness(101%) contrast(94%);
+}
+
+.section-container {
+  @apply max-w-6xl mx-auto mb-2 px-10  text-center;
+}
+
+@media (max-width: 576px) {
+  body {
+    background-image: url("../images/bg-header-mobile.png");
+  }
+}
+
+/* Tailwind v4 Theming API */
+@theme {
+  /* Breakpoints */
+  --sm: 480px;
+  --md: 768px;
+  --lg: 976px;
+  --xl: 1440px;
+
+  /* Colors */
+  --color-strongCyan: hsl(171, 66%, 44%);
+  --color-lightBlue: hsl(233, 100%, 69%);
+  --color-darkGrayishBlue: hsl(210, 10%, 33%);
+  --color-grayishBlue: hsl(201, 11%, 66%);
+
+  /* Font family */
+  --font-sans: "Bai Jamjuree", sans-serif;
+}

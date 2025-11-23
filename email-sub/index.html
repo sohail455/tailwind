@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/output.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="flex justify-center items-center h-screen bg-zinc-700">
+      <div class="flex flex-col md:flex-row bg-zinc-800 p-2 rounded-2xl">
+        <img
+          src="data/image.jpg"
+          alt=""
+          class="rounded-xl object-fit h-96 md:h-64 transform hover:scale-105 hover:rounded-2xl duration-200"
+        />
+        <div class="p-4 md:12">
+          <h2 class="text-white text-center md:text-right">
+            subscribe to get fitness advice into your mail
+          </h2>
+          <p class="text-sm text-center md:text-left text-white my-4 leading-5">
+            Lorem ipsum dolor sit, amet consectetur.
+          </p>
+          <div
+            class="flex flex-col md:flex-row space-y-4 md:space-x-3 md:space-y-0"
+          >
+            <input
+              placeholder="enter your email"
+              type="text"
+              class="text-white px-2 bg-zinc-800 border border-zinc-600 placeholder:text-center rounded-lg placeholder:md:text-left focus:outline-none md:text-left"
+            />
+            <button
+              class="bg-lime-500 hover:bg-lime-600 text-zinc-700 hover:text-white p-2 rounded-lg"
+            >
+              subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

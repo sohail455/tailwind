@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- main container -->
+    <div class="flex items-center justify-center min-h-screen bg-cyan-50">
+      <div class="felx flex-col space-y-8 p-6 rounded-xl shadow-xl bg-white">
+        <!-- nav bar -->
+        <div
+          class="flex flex-col md:flex-row space-y-6 md:space-y-0 md:space-x-6 items-center justify-center"
+        >
+          <div class="group">
+            <a href="#" class="text-md font-md">Avatar</a>
+            <div
+              class="border-b border-b-gray-500 opacity-0 group-hover:opacity-100 duration-150"
+            ></div>
+          </div>
+          <div class="group">
+            <a href="#" class="text-md font-md">Illustration</a>
+            <div
+              class="border-b border-b-gray-500 opacity-0 group-hover:opacity-100 duration-150"
+            ></div>
+          </div>
+          <div class="group">
+            <a href="#" class="text-md font-md">Images</a>
+            <div
+              class="border-b border-b-gray-500 opacity-0 group-hover:opacity-100 duration-150"
+            ></div>
+          </div>
+          <div class="group">
+            <a href="#" class="text-md font-md">Icons</a>
+            <div
+              class="border-b border-b-gray-500 opacity-0 group-hover:opacity-100 duration-150"
+            ></div>
+          </div>
+        </div>
+        <!-- middle layer -->
+        <div
+          class="flex flex-col space-y-4 justify-between md:sapce-y-0 md:flex-row"
+        >
+          <!-- input&button -->
+          <div
+            class="flex flex-row border-b-2 border-b-gray-400 group justify-center items-center"
+          >
+            <input
+              type="text"
+              placeholder="search"
+              class="border-none focus:outline-none"
+            />
+
+            <button>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-8 text-gray-300 duration-200 hover:scale-110"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <circle cx="10" cy="10" r="7" />
+                <line x1="21" y1="21" x2="15" y2="15" />
+              </svg>
+            </button>
+          </div>
+          <buuton
+            class="text-center rounded-lg bg-black text-white hover:bg-white hover:text-black duration-150 py-3 px-14 shadow-2xl"
+            >Upload</buuton
+          >
+        </div>
+        <!-- gallary images -->
+        <div class="grid gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+          <!-- image1 -->
+          <div class="relative group">
+            <div class="w-60">
+              <img src="images/image1.jpg" alt="" />
+            </div>
+            <div
+              class="flex duration-150 justify-between bg-black right-0 left-0 absolute bottom-0 py-2 px-6 bg-opacity-40 text-white opacity-0 group-hover:opacity-100"
+            >
+              <div class="font-normal">
+                <p class="text-sm">Abstract Painting</p>
+                <p class="text-xs">254 Likes - 354 Shares</p>
+              </div>
+              <div>
+                <img src="images/bookmark.svg" />
+              </div>
+            </div>
+          </div>
+          <!-- image1 -->
+          <div class="relative group">
+            <div class="w-60">
+              <img src="images/image2.jpg" alt="" />
+            </div>
+            <div
+              class="flex duration-150 justify-between bg-black right-0 left-0 absolute bottom-0 py-2 px-6 bg-opacity-40 text-white opacity-0 group-hover:opacity-100"
+            >
+              <div class="font-normal">
+                <p class="text-sm">Abstract Painting</p>
+                <p class="text-xs">254 Likes - 354 Shares</p>
+              </div>
+              <div>
+                <img src="images/bookmark.svg" />
+              </div>
+            </div>
+          </div>
+          <!-- image1 -->
+          <div class="relative group">
+            <div class="w-60">
+              <img src="images/image3.jpg" alt="" />
+            </div>
+            <div
+              class="flex duration-150 justify-between bg-black right-0 left-0 absolute bottom-0 py-2 px-6 bg-opacity-40 text-white opacity-0 group-hover:opacity-100"
+            >
+              <div class="font-normal">
+                <p class="text-sm">Abstract Painting</p>
+                <p class="text-xs">254 Likes - 354 Shares</p>
+              </div>
+              <div>
+                <img src="images/bookmark.svg" />
+              </div>
+            </div>
+          </div>
+          <!-- image1 -->
+          <div class="relative group">
+            <div class="w-60">
+              <img src="images/image4.jpg" alt="" />
+            </div>
+            <div
+              class="flex duration-150 justify-between bg-black right-0 left-0 absolute bottom-0 py-2 px-6 bg-opacity-40 text-white opacity-0 group-hover:opacity-100"
+            >
+              <div class="font-normal">
+                <p class="text-sm">Abstract Painting</p>
+                <p class="text-xs">254 Likes - 354 Shares</p>
+              </div>
+              <div>
+                <img src="images/bookmark.svg" />
+              </div>
+            </div>
+          </div>
+          <!-- image1 -->
+          <div class="relative group">
+            <div class="w-60">
+              <img src="images/image5.jpg" alt="" />
+            </div>
+            <div
+              class="flex duration-150 justify-between bg-black right-0 left-0 absolute bottom-0 py-2 px-6 bg-opacity-40 text-white opacity-0 group-hover:opacity-100"
+            >
+              <div class="font-normal">
+                <p class="text-sm">Abstract Painting</p>
+                <p class="text-xs">254 Likes - 354 Shares</p>
+              </div>
+              <div>
+                <img src="images/bookmark.svg" />
+              </div>
+            </div>
+          </div>
+          <!-- image1 -->
+          <div class="relative group">
+            <div class="w-60">
+              <img src="images/image6.jpg" alt="" />
+            </div>
+            <div
+              class="flex duration-150 justify-between bg-black right-0 left-0 absolute bottom-0 py-2 px-6 bg-opacity-40 text-white opacity-0 group-hover:opacity-100"
+            >
+              <div class="font-normal">
+                <p class="text-sm">Abstract Painting</p>
+                <p class="text-xs">254 Likes - 354 Shares</p>
+              </div>
+              <div>
+                <img src="images/bookmark.svg" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
