@@ -1,5 +1,16 @@
 @import "tailwindcss" @theme {
-  --font-display: "Oswald", sans-serif;
-  --font-display--font-feature-settings: "cv02", "cv03", "cv04", "cv11";
-  --font-display--font-variation-settings: "opsz" 32;
+  /* Breakpoints */
+  --sm: 480px;
+  --md: 768px;
+  --lg: 976px;
+  --xl: 1440px;
+
+  /* Colors */
+  --color-strongCyan: hsl(171, 66%, 44%);
+  --color-lightBlue: hsl(233, 100%, 69%);
+  --color-darkGrayishBlue: hsl(210, 10%, 33%);
+  --color-grayishBlue: hsl(201, 11%, 66%);
+
+  /* Font family */
+  --font-sans: "Bai Jamjuree", sans-serif;
 }
